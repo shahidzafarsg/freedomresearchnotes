@@ -43,9 +43,12 @@ export function sanitizeHtml(html: string, baseHref: string, extraCss: string): 
   const base = doc.createElement('base')
   base.href = baseHref
   head.prepend(base)
+  // Only the copy in the project is shown: nothing is fetched from the internet, which keeps
+  // the page as it was saved and tells no website that it is being read.
   const csp = doc.createElement('meta')
   csp.httpEquiv = 'Content-Security-Policy'
-  csp.content = "script-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'"
+  csp.content =
+    "default-src frnfile: data: blob:; style-src frnfile: data: 'unsafe-inline'; img-src frnfile: data: blob:; font-src frnfile: data:; media-src frnfile: data: blob:; script-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; connect-src 'none'"
   head.prepend(csp)
   const style = doc.createElement('style')
   style.textContent = extraCss
