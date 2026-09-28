@@ -2,7 +2,7 @@
   "name": "freedomresearchnotes",
   "productName": "FreedomResearchNotes",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A research notes manager for Windows and macOS: read PDF papers, highlight passages, keep your notes with their exact page and paragraph, and export them to Word or Markdown.",
   "author": {
     "name": "Shahid Zafar",

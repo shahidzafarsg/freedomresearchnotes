@@ -64,7 +64,7 @@ portable:
   artifactName: ${productName}-${version}-portable-${arch}.${ext}
 
 mac:
-  icon: build/icon.png
+  icon: build/icon-mac.png
   category: public.app-category.education
   # FreedomResearchNotes-1.0.0-mac-arm64.dmg and .zip, and the same for x64.
   artifactName: ${productName}-${version}-mac-${arch}.${ext}
