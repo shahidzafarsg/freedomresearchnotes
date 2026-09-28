@@ -1,11 +1,11 @@
 {
   "format": "FreedomResearchNotes",
   "version": 1,
-  "id": "8df6e100657b9e78",
+  "id": "ffea9678e00502d2",
   "name": "Sample Project",
-  "description": "A sample: one paper with highlights, notes and a snapshot of its figure, and a note page that quotes it. Double-click a note to see its place in the paper, or double-click a highlight to see its note.",
-  "created": "2026-09-28T02:45:23.043Z",
-  "modified": "2026-09-28T02:45:38.504Z",
+  "description": "A sample: three short papers, a web page, a picture and a captured website, with highlights, notes, snapshots and note pages. Double-click a note to see its place, or double-click a highlight to see its note.",
+  "created": "2026-09-28T04:24:51.658Z",
+  "modified": "2026-09-28T04:25:30.469Z",
   "colorLabels": {
     "yellow": "Key finding",
     "green": "Method",
@@ -16,31 +16,51 @@
   },
   "items": [
     {
-      "id": "218185e90fce24d0",
+      "id": "02d3e7e0689b5c5b",
       "type": "folder",
-      "name": "Papers",
+      "name": "Literature",
       "parent": null,
-      "added": "2026-09-28T02:45:23.085Z"
+      "added": "2026-09-28T04:24:51.689Z"
     },
     {
-      "id": "16ea0c0c8c86e53f",
+      "id": "cc3fc114c12abcfb",
+      "type": "folder",
+      "name": "Web sources",
+      "parent": null,
+      "added": "2026-09-28T04:24:51.700Z"
+    },
+    {
+      "id": "4fb7dce6855cc095",
+      "type": "folder",
+      "name": "Figures",
+      "parent": null,
+      "added": "2026-09-28T04:24:51.709Z"
+    },
+    {
+      "id": "db6fe84719e47743",
       "type": "folder",
       "name": "Writing",
       "parent": null,
-      "added": "2026-09-28T02:45:23.099Z"
+      "added": "2026-09-28T04:24:51.718Z"
     },
     {
-      "id": "41cfd6f29154c9a0",
+      "id": "404a823e68abbf4e",
+      "type": "folder",
+      "name": "Retrieval practice",
+      "parent": "02d3e7e0689b5c5b",
+      "added": "2026-09-28T04:24:51.727Z"
+    },
+    {
+      "id": "3089a42095395fa9",
       "type": "pdf",
       "name": "Sample and Example 2025 - Retrieval practice and long-term retention",
-      "parent": "218185e90fce24d0",
+      "parent": "404a823e68abbf4e",
       "file": "pdfs/Sample and Example 2025 - Retrieval practice and long-term retention.pdf",
-      "size": 7500,
-      "sha1": "d8ef2c44f0b53f7d0e0ba779f664f954c7df366b",
-      "added": "2026-09-28T02:45:23.115Z",
+      "size": 7559,
+      "sha1": "55d3705c04ef5b9e23ac3745cf3a50d9b026b7e0",
+      "added": "2026-09-28T04:24:51.737Z",
       "meta": {
         "kind": "article",
-        "title": "Retrieval Practice and Long-Term Retention in Introductory Statistics",
         "authors": [
           {
             "family": "Sample",
@@ -56,17 +76,162 @@
         "volume": "12",
         "issue": "3",
         "pages": "45–47",
+        "title": "Retrieval Practice and Long-Term Retention in Introductory Statistics",
         "abstract": "Students often reread their notes to prepare for examinations, although testing oneself is known to produce more durable learning. This sample study compared three ways of revising for an introductory statistics course: rereading, massed retrieval practice and spaced retrieval practice. One hundred and twenty undergraduates took part over six weeks. On a final test given one month after the last session, students who practised retrieval at spaced intervals recalled 64% of the key ideas, against 47% after massed retrieval and 38% after rereading. The advantage held for both definitions and worked problems. We discuss why spacing and retrieval work together, and what this means for the design of revision schedules."
       },
       "notesFile": "notes/Sample and Example 2025 - Retrieval practice and long-term retention.json"
     },
     {
-      "id": "a2816c3f7a6b2cee",
+      "id": "a06b2b49bf814f46",
+      "type": "folder",
+      "name": "Interleaving",
+      "parent": "02d3e7e0689b5c5b",
+      "added": "2026-09-28T04:24:51.780Z"
+    },
+    {
+      "id": "e9e3455782e12d64",
+      "type": "pdf",
+      "name": "Demo and Model 2024 - Interleaved practice and transfer in introductory algebra",
+      "parent": "a06b2b49bf814f46",
+      "file": "pdfs/Demo and Model 2024 - Interleaved practice and transfer in introductory algebra.pdf",
+      "size": 5072,
+      "sha1": "c0c1b225791217273ed9b9cafc64e9748f09e166",
+      "added": "2026-09-28T04:24:51.808Z",
+      "meta": {
+        "kind": "article",
+        "authors": [
+          {
+            "family": "Demo",
+            "given": "Anna"
+          },
+          {
+            "family": "Model",
+            "given": "Ben"
+          }
+        ],
+        "year": "2024",
+        "publication": "Journal of Example Education",
+        "volume": "8",
+        "issue": "2",
+        "pages": "112–113",
+        "title": "Interleaved Practice and Transfer in Introductory Algebra",
+        "abstract": "Practice sets in mathematics textbooks usually group problems of one kind together. This sample study compared such blocked practice with interleaved practice, in which problems of different kinds are mixed, in two first-year algebra classes over four weeks. During practice, students in the blocked condition answered more problems correctly, but on a test one week later the students who had interleaved their practice did far better. Interleaving appears to teach students to choose a method as well as to carry it out."
+      },
+      "notesFile": "notes/Demo and Model 2024 - Interleaved practice and transfer in introductory algebra.json"
+    },
+    {
+      "id": "59f78f31f867f417",
+      "type": "folder",
+      "name": "Sleep",
+      "parent": "02d3e7e0689b5c5b",
+      "added": "2026-09-28T04:24:51.844Z"
+    },
+    {
+      "id": "cb81c0f233be82d0",
+      "type": "pdf",
+      "name": "Instance 2022 - Sleep and the consolidation of new learning",
+      "parent": "59f78f31f867f417",
+      "file": "pdfs/Instance 2022 - Sleep and the consolidation of new learning.pdf",
+      "size": 3929,
+      "sha1": "37cbfb29f61f0afcf36f2f8e931503279f55e343",
+      "added": "2026-09-28T04:24:51.860Z",
+      "meta": {
+        "kind": "article",
+        "authors": [
+          {
+            "family": "Instance",
+            "given": "Carla"
+          }
+        ],
+        "year": "2022",
+        "publication": "Sample Review of Learning",
+        "volume": "3",
+        "issue": "1",
+        "pages": "7–8",
+        "title": "Sleep and the Consolidation of New Learning: A Brief Review",
+        "abstract": "This brief sample review summarises what is known about the part sleep plays in learning. Memories are not fixed at the moment of study: they are stabilised over the hours that follow, a process known as consolidation, and much of it takes place during sleep. Studies in which learners either slept or stayed awake after studying find better recall after sleep, and the benefit is greatest for material that is later tested. The review closes with practical advice for students preparing for examinations."
+      },
+      "notesFile": "notes/Instance 2022 - Sleep and the consolidation of new learning.json"
+    },
+    {
+      "id": "98bd2eb8736fc9fa",
+      "type": "image",
+      "name": "Forgetting curve",
+      "parent": "4fb7dce6855cc095",
+      "file": "images/Forgetting curve.png",
+      "size": 98912,
+      "sha1": "12e1d5798e91ee40647e5d9be9883023f8fe7a44",
+      "added": "2026-09-28T04:25:18.915Z",
+      "meta": {
+        "kind": "other",
+        "title": "Forgetting and review: a sketch",
+        "year": "2025"
+      },
+      "notesFile": "notes/Forgetting curve.json"
+    },
+    {
+      "id": "34df449b2b8a5ac8",
+      "type": "html",
+      "name": "Why spacing works",
+      "parent": "cc3fc114c12abcfb",
+      "file": "web/Why spacing works/Why spacing works.html",
+      "size": 1820,
+      "sha1": "8333302aa25bd7f96fcab655f3ab2aec7c6e7e2a",
+      "added": "2026-09-28T04:25:20.186Z",
+      "meta": {
+        "kind": "webpage",
+        "title": "Why spacing works",
+        "authors": [
+          {
+            "family": "Reader",
+            "given": "Ada"
+          }
+        ],
+        "year": "2024",
+        "publication": "Example Learning Blog"
+      },
+      "notesFile": "notes/Why spacing works.json"
+    },
+    {
+      "id": "9ea0a09d1b9a8c2a",
+      "type": "web",
+      "name": "FreedomResearchNotes",
+      "parent": "cc3fc114c12abcfb",
+      "file": "web/FreedomResearchNotes FreedomSoft (captured 2026-09-28).pdf",
+      "size": 3032960,
+      "sha1": "f37518ded7ee98eae01d7b40e058466c5b294351",
+      "added": "2026-09-28T04:25:30.339Z",
+      "meta": {
+        "kind": "webpage",
+        "publication": "freedomsoft.uk",
+        "title": "FreedomResearchNotes",
+        "authors": [
+          {
+            "family": "Zafar",
+            "given": "Shahid"
+          }
+        ],
+        "url": "https://freedomsoft.uk/freedomresearchnotes",
+        "accessed": "2026-09-28T04:25:25.592Z"
+      },
+      "notesFile": "notes/FreedomResearchNotes.json"
+    },
+    {
+      "id": "7df1189c882b0b87",
       "type": "note",
       "name": "Literature review draft",
-      "parent": "16ea0c0c8c86e53f",
+      "parent": "db6fe84719e47743",
       "notesFile": "notes/Literature review draft.json",
-      "added": "2026-09-28T02:45:38.442Z",
+      "added": "2026-09-28T04:25:30.386Z",
+      "meta": {}
+    },
+    {
+      "id": "c48b0ef04a801e8d",
+      "type": "note",
+      "name": "Meeting notes",
+      "parent": "db6fe84719e47743",
+      "notesFile": "notes/Meeting notes.json",
+      "added": "2026-09-28T04:25:30.452Z",
       "meta": {}
     }
   ]

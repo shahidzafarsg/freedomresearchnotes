@@ -171,15 +171,19 @@ async function writeDirty(only?: string[]) {
   try {
     for (const key of keys) {
       if (key === MANIFEST_KEY) continue
-      const item = s.manifest.items.find((i) => i.id === key)
+      // Looked up now, not when the save began: a rename meanwhile moves the notes file.
+      const item = getProject().manifest?.items.find((i) => i.id === key)
       const doc = getProject().notes[key]
       if (!item?.notesFile || !doc) continue
       await call('project:writeText', item.notesFile, JSON.stringify(doc, null, 1))
     }
     if (taken[MANIFEST_KEY]) {
-      const manifest = { ...getProject().manifest!, modified: nowIso() }
-      await call('project:saveManifest', manifest)
-      useProject.setState({ manifest })
+      const written = { ...getProject().manifest!, modified: nowIso() }
+      await call('project:saveManifest', written)
+      // Only the time of the save is taken from what was written. Putting back the whole
+      // manifest would undo whatever changed while it was being written, such as a rename,
+      // a move or the details of an import; those changes stay, and the next save writes them.
+      useProject.setState((st) => (st.manifest ? { manifest: { ...st.manifest, modified: written.modified } } : {}))
     }
     useProject.setState((st) => ({
       saveState: Object.keys(st.dirty).length ? 'unsaved' : 'saved',

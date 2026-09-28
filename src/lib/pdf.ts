@@ -279,6 +279,10 @@ async function buildLayout(doc: PDFDocumentProxy, pageNo: number): Promise<PageL
     else if (short && !/[.,;:]$/.test(text) && (size >= body * 1.12 || (size >= body * 0.97 && (NUMBERED_HEADING.test(text) || (HEADING_WORDS.test(text) && text.length < 60)))))
       role = 'heading'
     else if (size < body * 0.82) role = 'small'
+    // Not paragraphs, so not counted as one: the caption of a table or figure, and the short
+    // unpunctuated scraps of a table's cells, a chart's labels or a line of authors.
+    else if (/^(table|figure|fig\.|chart|exhibit)\s+[\dIVX]+[.:]/i.test(text)) role = 'small'
+    else if (dr.lines.length === 1 && text.length < 60 && x1 - x0 < W * 0.4 && !/[.!?;:,"'”’)\]]$/.test(text)) role = 'small'
     return { x0: x0 / W, y0: y0 / H, x1: x1 / W, y1: y1 / H, size, text, lines: dr.lines.length, role }
   })
 

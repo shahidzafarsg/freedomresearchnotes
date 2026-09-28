@@ -175,7 +175,24 @@ try {
   const bib = written.bibtex && fs.existsSync(written.bibtex) ? fs.readFileSync(written.bibtex, 'utf8') : ''
   check('the BibTeX has the notes in annote', /@article\{sample2025retrieval,/.test(bib) && /annote\s*=/.test(bib))
 
-  // 8. The About box.
+  // 8. A change made while the project file is being saved is kept, in the app and on disk.
+  const kept = await c.evaluate(`(async () => {
+    const S = ${F}.store
+    const id = ${J(itemId)}
+    S.editItem(id, (i) => ({ ...i, meta: { ...i.meta, citeKey: 'during' } }))
+    const saving = S.saveTree()
+    // Once the file is being written, change it again.
+    for (let n = 0; n < 5000 && S.getProject().saveState !== 'saving'; n++) await new Promise((r) => setTimeout(r, 0))
+    S.editItem(id, (i) => ({ ...i, meta: { ...i.meta, citeKey: 'after' } }))
+    await saving
+    await S.saveTree()
+    return S.getProject().manifest.items.find((i) => i.id === id).meta.citeKey
+  })()`)
+  const savedManifest = JSON.parse(fs.readFileSync(projectFile, 'utf8'))
+  const keptOnDisk = savedManifest.items.find((i) => i.id === itemId)?.meta?.citeKey
+  check('a change made during a save is kept', kept === 'after' && keptOnDisk === 'after', { inApp: kept, onDisk: keptOnDisk })
+
+  // 9. The About box.
   await c.evaluate(`${F}.runCommand('about')`)
   await sleep(700)
   const about = await c.evaluate(`document.querySelector('[role=dialog]')?.innerText ?? ''`)

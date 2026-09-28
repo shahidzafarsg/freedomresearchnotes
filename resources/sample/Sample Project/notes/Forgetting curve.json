@@ -1,0 +1,31 @@
+{
+ "format": "FreedomResearchNotes/notes",
+ "version": 1,
+ "item": "98bd2eb8736fc9fa",
+ "entries": [
+  {
+   "id": "2b08fdc11a272c97",
+   "comment": "<p>Each review lifts recall back up, and it fades more slowly afterwards: the idea behind spaced practice.</p>",
+   "color": "green",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "spacing effect",
+    "figure"
+   ],
+   "created": "2026-09-28T04:25:19.878Z",
+   "modified": "2026-09-28T04:25:20.162Z",
+   "kind": "area",
+   "anchor": {
+    "type": "image",
+    "rect": {
+     "x": 0.11875843454790823,
+     "y": 0.15941347261196087,
+     "w": 0.23076923076923078,
+     "h": 0.45884089471379214
+    }
+   },
+   "screenshot": "screenshots/Forgetting curve/2b08fdc11a272c97.png"
+  }
+ ]
+}

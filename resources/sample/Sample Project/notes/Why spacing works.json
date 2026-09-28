@@ -1,0 +1,57 @@
+{
+ "format": "FreedomResearchNotes/notes",
+ "version": 1,
+ "item": "34df449b2b8a5ac8",
+ "entries": [
+  {
+   "id": "711b56b2613855e7",
+   "comment": "<p>A plain-English explanation for the introduction of the chapter.</p>",
+   "color": "green",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "spacing effect"
+   ],
+   "created": "2026-09-28T04:25:22.545Z",
+   "modified": "2026-09-28T04:25:24.067Z",
+   "kind": "text",
+   "quote": "the effort of recalling strengthens the memory more than an easy repetition would",
+   "anchor": {
+    "type": "html",
+    "start": 479,
+    "end": 560,
+    "exact": "the effort of recalling strengthens the memory more than an easy repetition would",
+    "prefix": "ew comes after some forgetting, ",
+    "suffix": ". Each review also slows the rat",
+    "paragraph": 4,
+    "section": "Forgetting helps"
+   },
+   "screenshot": "screenshots/Why spacing works/711b56b2613855e7.png"
+  },
+  {
+   "id": "28b8ae0622eac7db",
+   "comment": "<p>The same point as the testing effect, put simply. Worth quoting to students.</p>",
+   "color": "pink",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "students"
+   ],
+   "created": "2026-09-28T04:25:24.073Z",
+   "modified": "2026-09-28T04:25:25.590Z",
+   "kind": "text",
+   "quote": "Familiarity, however, is not the same as being able to recall something when it is needed.",
+   "anchor": {
+    "type": "html",
+    "start": 328,
+    "end": 418,
+    "exact": "Familiarity, however, is not the same as being able to recall something when it is needed.",
+    "prefix": " looks more familiar each time. ",
+    "suffix": "\nForgetting helps\nWhen a review ",
+    "paragraph": 3,
+    "section": "Why spacing works"
+   },
+   "screenshot": "screenshots/Why spacing works/28b8ae0622eac7db.png"
+  }
+ ]
+}

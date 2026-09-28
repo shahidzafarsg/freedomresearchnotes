@@ -1,0 +1,144 @@
+{
+ "format": "FreedomResearchNotes/notes",
+ "version": 1,
+ "item": "cb81c0f233be82d0",
+ "entries": [
+  {
+   "id": "d70aa04dde57191e",
+   "comment": "<p>Definition of <strong>consolidation</strong>.</p>",
+   "color": "blue",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "definition",
+    "sleep"
+   ],
+   "created": "2026-09-28T04:25:16.457Z",
+   "modified": "2026-09-28T04:25:16.732Z",
+   "kind": "text",
+   "quote": "Consolidation is the process by which a new and fragile memory becomes stable and resistant to interference.",
+   "anchor": {
+    "type": "pdf",
+    "page": 1,
+    "pageLabel": "7",
+    "rects": [
+     {
+      "p": 1,
+      "x": 0.13099493894601544,
+      "y": 0.4577840909090909,
+      "w": 0.7128746209230399,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 1,
+      "x": 0.13099493894601544,
+      "y": 0.4758877840909091,
+      "w": 0.09285643903639139,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 2,
+    "section": "1. What consolidation is"
+   },
+   "screenshot": "screenshots/Instance 2022 - Sleep and the cb81c0/p001-d70aa04dde57191e.png"
+  },
+  {
+   "id": "66cef1607f54bfea",
+   "comment": "<p>Which studies does the 20% come from? Look up the originals.</p>",
+   "color": "orange",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "sleep",
+    "to check"
+   ],
+   "created": "2026-09-28T04:25:17.254Z",
+   "modified": "2026-09-28T04:25:17.533Z",
+   "kind": "text",
+   "quote": "a night of sleep after learning improved recall by about 20% compared with an equal period awake",
+   "anchor": {
+    "type": "pdf",
+    "page": 1,
+    "pageLabel": "7",
+    "rects": [
+     {
+      "p": 1,
+      "x": 0.7980503582402796,
+      "y": 0.5769886363636364,
+      "w": 0.07091014244256105,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 1,
+      "x": 0.13099493894601544,
+      "y": 0.5949857954545454,
+      "w": 0.6553132123383274,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 3,
+    "section": "2. Evidence from studies of sleep"
+   },
+   "screenshot": "screenshots/Instance 2022 - Sleep and the cb81c0/p001-66cef1607f54bfea.png"
+  },
+  {
+   "id": "311bde594b720064",
+   "comment": "<p>Advice for the study skills handout.</p>",
+   "color": "purple",
+   "highlight": false,
+   "listed": true,
+   "tags": [
+    "teaching",
+    "sleep"
+   ],
+   "created": "2026-09-28T04:25:18.053Z",
+   "modified": "2026-09-28T04:25:18.314Z",
+   "kind": "text",
+   "quote": "Students are likely to remember more if they study in the evening and sleep afterwards",
+   "anchor": {
+    "type": "pdf",
+    "page": 1,
+    "pageLabel": "7",
+    "rects": [
+     {
+      "p": 1,
+      "x": 0.7704962016990681,
+      "y": 0.7410866477272727,
+      "w": 0.09085945972746626,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 1,
+      "x": 0.13099493894601544,
+      "y": 0.7591903409090909,
+      "w": 0.546049691717545,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 5,
+    "section": "3. Implications for students"
+   },
+   "screenshot": "screenshots/Instance 2022 - Sleep and the cb81c0/p001-311bde594b720064.png"
+  },
+  {
+   "id": "a7a5c2e31edaffe4",
+   "comment": "<p><strong>Link:</strong> spreading study over several days also gives several nights of consolidation. This may be part of why spacing works (see Sample &amp; Example, 2025).</p>",
+   "color": "yellow",
+   "highlight": false,
+   "listed": true,
+   "tags": [
+    "spacing effect",
+    "sleep"
+   ],
+   "created": "2026-09-28T04:25:18.829Z",
+   "modified": "2026-09-28T04:25:18.839Z",
+   "kind": "note",
+   "anchor": {
+    "type": "pdf",
+    "page": 2,
+    "pageLabel": "8",
+    "rects": []
+   }
+  }
+ ]
+}

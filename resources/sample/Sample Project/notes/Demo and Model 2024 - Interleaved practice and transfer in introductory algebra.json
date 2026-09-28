@@ -1,0 +1,186 @@
+{
+ "format": "FreedomResearchNotes/notes",
+ "version": 1,
+ "item": "e9e3455782e12d64",
+ "entries": [
+  {
+   "id": "071c77eca7d47c1c",
+   "comment": "<p>Definition of a <strong>desirable difficulty</strong>.</p>",
+   "color": "blue",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "definition",
+    "desirable difficulties"
+   ],
+   "created": "2026-09-28T04:25:09.913Z",
+   "modified": "2026-09-28T04:25:10.187Z",
+   "kind": "text",
+   "quote": "It has been described as a desirable difficulty: a condition that slows learning during practice but improves what is retained afterwards.",
+   "anchor": {
+    "type": "pdf",
+    "page": 1,
+    "pageLabel": "112",
+    "rects": [
+     {
+      "p": 1,
+      "x": 0.1741241219724052,
+      "y": 0.5569886363636364,
+      "w": 0.6856155199379418,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 1,
+      "x": 0.13099493894601544,
+      "y": 0.5750852272727273,
+      "w": 0.30586411346200193,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 4,
+    "section": "1. Introduction"
+   },
+   "screenshot": "screenshots/Demo and Model 2024 e9e345/p001-071c77eca7d47c1c.png"
+  },
+  {
+   "id": "cf2be6b59957bc9f",
+   "comment": "<p>How the interleaving was done: the four kinds of problem mixed at random on each worksheet.</p>",
+   "color": "green",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "method",
+    "interleaving"
+   ],
+   "created": "2026-09-28T04:25:10.707Z",
+   "modified": "2026-09-28T04:25:10.966Z",
+   "kind": "text",
+   "quote": "each worksheet mixed the four kinds of problem in a random order",
+   "anchor": {
+    "type": "pdf",
+    "page": 1,
+    "pageLabel": "112",
+    "rects": [
+     {
+      "p": 1,
+      "x": 0.7105907449991966,
+      "y": 0.6941903409090909,
+      "w": 0.11442867955695694,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 1,
+      "x": 0.13099493894601544,
+      "y": 0.7122869318181818,
+      "w": 0.3757190851441999,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 5,
+    "section": "2. Method"
+   },
+   "screenshot": "screenshots/Demo and Model 2024 e9e345/p001-cf2be6b59957bc9f.png"
+  },
+  {
+   "id": "c82dd9b6b7d7c64a",
+   "comment": "<p>The reversal: blocked practice looked better during practice (89%) but was far worse a week later.</p>",
+   "color": "yellow",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "results",
+    "interleaving"
+   ],
+   "created": "2026-09-28T04:25:12.001Z",
+   "modified": "2026-09-28T04:25:12.265Z",
+   "kind": "text",
+   "quote": "On the test one week later, the interleaved class answered 63% correctly against 38% for the blocked class, a difference of 25 percentage points.",
+   "anchor": {
+    "type": "pdf",
+    "page": 2,
+    "pageLabel": "113",
+    "rects": [
+     {
+      "p": 2,
+      "x": 0.17414753970266308,
+      "y": 0.21728693181818182,
+      "w": 0.6834942736785026,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 2,
+      "x": 0.13099493894601544,
+      "y": 0.235390625,
+      "w": 0.37819132277775547,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 1,
+    "section": "3. Results"
+   },
+   "screenshot": "screenshots/Demo and Model 2024 e9e345/p002-c82dd9b6b7d7c64a.png"
+  },
+  {
+   "id": "5aed41fa19a7defa",
+   "comment": "<p>Quote this in the discussion chapter: students judge their learning by how practice feels.</p>",
+   "color": "pink",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "desirable difficulties"
+   ],
+   "created": "2026-09-28T04:25:13.297Z",
+   "modified": "2026-09-28T04:25:13.560Z",
+   "kind": "text",
+   "quote": "performance during practice is a poor guide to what has been learnt",
+   "anchor": {
+    "type": "pdf",
+    "page": 2,
+    "pageLabel": "113",
+    "rects": [
+     {
+      "p": 2,
+      "x": 0.3096074984435251,
+      "y": 0.3002840909090909,
+      "w": 0.4982831704892352,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 2,
+    "section": "4. Discussion"
+   },
+   "screenshot": "screenshots/Demo and Model 2024 e9e345/p002-5aed41fa19a7defa.png"
+  },
+  {
+   "id": "9a99793db4b957e6",
+   "comment": "<p>Table 1 shows the reversal at a glance. Use it in the presentation.</p>",
+   "color": "purple",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "figure",
+    "interleaving"
+   ],
+   "created": "2026-09-28T04:25:14.595Z",
+   "modified": "2026-09-28T04:25:14.844Z",
+   "kind": "area",
+   "quote": "Table 1. Percentage of problems answered correctly, by condition.Condition During practice Test one week laterBlocked practice 89% 38% Interleaved practice 64% 63%",
+   "anchor": {
+    "type": "pdf",
+    "page": 2,
+    "pageLabel": "113",
+    "rects": [
+     {
+      "p": 2,
+      "x": 0.15295629820051415,
+      "y": 0.08798295454545454,
+      "w": 0.6928020565552699,
+      "h": 0.10363636363636364
+     }
+    ],
+    "section": "3. Results"
+   },
+   "screenshot": "screenshots/Demo and Model 2024 e9e345/p002-9a99793db4b957e6.png"
+  }
+ ]
+}
