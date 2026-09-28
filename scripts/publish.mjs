@@ -72,7 +72,7 @@ if (!fs.existsSync(notesFile)) {
 const assets = [...flat, sumsFile]
 let exists = true
 try {
-  gh('release', 'view', tag, '-R', DOWNLOADS, '--json', 'tagName')
+  execFileSync('gh', ['release', 'view', tag, '-R', DOWNLOADS, '--json', 'tagName'], { stdio: 'ignore' })
 } catch {
   exists = false
 }
