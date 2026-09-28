@@ -1,0 +1,73 @@
+{
+  "format": "FreedomResearchNotes",
+  "version": 1,
+  "id": "8df6e100657b9e78",
+  "name": "Sample Project",
+  "description": "A sample: one paper with highlights, notes and a snapshot of its figure, and a note page that quotes it. Double-click a note to see its place in the paper, or double-click a highlight to see its note.",
+  "created": "2026-09-28T02:45:23.043Z",
+  "modified": "2026-09-28T02:45:38.504Z",
+  "colorLabels": {
+    "yellow": "Key finding",
+    "green": "Method",
+    "blue": "Definition",
+    "pink": "Question or critique",
+    "purple": "Idea for my work",
+    "orange": "To check"
+  },
+  "items": [
+    {
+      "id": "218185e90fce24d0",
+      "type": "folder",
+      "name": "Papers",
+      "parent": null,
+      "added": "2026-09-28T02:45:23.085Z"
+    },
+    {
+      "id": "16ea0c0c8c86e53f",
+      "type": "folder",
+      "name": "Writing",
+      "parent": null,
+      "added": "2026-09-28T02:45:23.099Z"
+    },
+    {
+      "id": "41cfd6f29154c9a0",
+      "type": "pdf",
+      "name": "Sample and Example 2025 - Retrieval practice and long-term retention",
+      "parent": "218185e90fce24d0",
+      "file": "pdfs/Sample and Example 2025 - Retrieval practice and long-term retention.pdf",
+      "size": 7500,
+      "sha1": "d8ef2c44f0b53f7d0e0ba779f664f954c7df366b",
+      "added": "2026-09-28T02:45:23.115Z",
+      "meta": {
+        "kind": "article",
+        "title": "Retrieval Practice and Long-Term Retention in Introductory Statistics",
+        "authors": [
+          {
+            "family": "Sample",
+            "given": "Clara"
+          },
+          {
+            "family": "Example",
+            "given": "David"
+          }
+        ],
+        "year": "2025",
+        "publication": "Journal of Sample Studies",
+        "volume": "12",
+        "issue": "3",
+        "pages": "45–47",
+        "abstract": "Students often reread their notes to prepare for examinations, although testing oneself is known to produce more durable learning. This sample study compared three ways of revising for an introductory statistics course: rereading, massed retrieval practice and spaced retrieval practice. One hundred and twenty undergraduates took part over six weeks. On a final test given one month after the last session, students who practised retrieval at spaced intervals recalled 64% of the key ideas, against 47% after massed retrieval and 38% after rereading. The advantage held for both definitions and worked problems. We discuss why spacing and retrieval work together, and what this means for the design of revision schedules."
+      },
+      "notesFile": "notes/Sample and Example 2025 - Retrieval practice and long-term retention.json"
+    },
+    {
+      "id": "a2816c3f7a6b2cee",
+      "type": "note",
+      "name": "Literature review draft",
+      "parent": "16ea0c0c8c86e53f",
+      "notesFile": "notes/Literature review draft.json",
+      "added": "2026-09-28T02:45:38.442Z",
+      "meta": {}
+    }
+  ]
+}

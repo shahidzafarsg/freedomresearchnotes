@@ -1,0 +1,17 @@
+# Keep line endings LF in the repository, whatever the working copy uses.
+* text=auto eol=lf
+
+# Binary: never touch these.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.icns binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+
+# The installer's copy of the licence keeps its Windows line endings and byte-order mark.
+build/license.txt -text

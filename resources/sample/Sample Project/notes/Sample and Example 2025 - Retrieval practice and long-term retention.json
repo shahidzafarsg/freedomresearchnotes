@@ -1,0 +1,359 @@
+{
+ "format": "FreedomResearchNotes/notes",
+ "version": 1,
+ "item": "41cfd6f29154c9a0",
+ "entries": [
+  {
+   "id": "5c109ca330387da9",
+   "comment": "<p>The testing effect in one sentence. A good opening for the literature review.</p>",
+   "color": "yellow",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "testing effect"
+   ],
+   "created": "2026-09-28T02:45:27.374Z",
+   "modified": "2026-09-28T02:45:27.778Z",
+   "kind": "text",
+   "quote": "information that is retrieved from memory is remembered better than information that is only studied again",
+   "anchor": {
+    "type": "pdf",
+    "page": 1,
+    "pageLabel": "45",
+    "rects": [
+     {
+      "p": 1,
+      "x": 0.7047130123815071,
+      "y": 0.4900852272727273,
+      "w": 0.13661150699409544,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 1,
+      "x": 0.13099493894601544,
+      "y": 0.5081889204545454,
+      "w": 0.6525293659121947,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 4,
+    "section": "1. Introduction"
+   },
+   "screenshot": "screenshots/Sample and Example 2025 41cfd6/p001-5c109ca330387da9.png"
+  },
+  {
+   "id": "23167a0d24fc5f34",
+   "comment": "<p>Is this still true for online courses? Look for a recent survey.</p>",
+   "color": "orange",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "students"
+   ],
+   "created": "2026-09-28T02:45:28.305Z",
+   "modified": "2026-09-28T02:45:28.597Z",
+   "kind": "text",
+   "quote": "rereading and highlighting remain the most popular ways to revise",
+   "anchor": {
+    "type": "pdf",
+    "page": 1,
+    "pageLabel": "45",
+    "rects": [
+     {
+      "p": 1,
+      "x": 0.4255833956760122,
+      "y": 0.5261860795454546,
+      "w": 0.4424251762331298,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 1,
+      "x": 0.13099493894601544,
+      "y": 0.5442897727272727,
+      "w": 0.044166545328566835,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 4,
+    "section": "1. Introduction"
+   },
+   "screenshot": "screenshots/Sample and Example 2025 41cfd6/p001-23167a0d24fc5f34.png"
+  },
+  {
+   "id": "31cd0d242e9ca213",
+   "comment": "",
+   "color": "yellow",
+   "highlight": true,
+   "listed": false,
+   "tags": [],
+   "created": "2026-09-28T02:45:29.132Z",
+   "modified": "2026-09-28T02:45:29.169Z",
+   "kind": "text",
+   "quote": "perhaps because they feel fluent and require little effort",
+   "anchor": {
+    "type": "pdf",
+    "page": 1,
+    "pageLabel": "45",
+    "rects": [
+     {
+      "p": 1,
+      "x": 0.18439889628353953,
+      "y": 0.5442897727272727,
+      "w": 0.40945034468388497,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 4,
+    "section": "1. Introduction"
+   },
+   "screenshot": "screenshots/Sample and Example 2025 41cfd6/p001-31cd0d242e9ca213.png"
+  },
+  {
+   "id": "28a4a10c90f89399",
+   "comment": "<p>Definition of the <strong>spacing effect</strong>.</p>",
+   "color": "blue",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "spacing effect",
+    "definition"
+   ],
+   "created": "2026-09-28T02:45:29.682Z",
+   "modified": "2026-09-28T02:45:29.984Z",
+   "kind": "text",
+   "quote": "Study sessions that are spread out over time lead to better retention than the same amount of study crowded into a single session.",
+   "anchor": {
+    "type": "pdf",
+    "page": 1,
+    "pageLabel": "45",
+    "rects": [
+     {
+      "p": 1,
+      "x": 0.4690339939146851,
+      "y": 0.5712855113636364,
+      "w": 0.3784337374728872,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 1,
+      "x": 0.13099493894601544,
+      "y": 0.5892897727272727,
+      "w": 0.5691784856252008,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 5,
+    "section": "1. Introduction"
+   },
+   "screenshot": "screenshots/Sample and Example 2025 41cfd6/p001-28a4a10c90f89399.png"
+  },
+  {
+   "id": "65719633ec0466b2",
+   "comment": "<p>The spacing schedule: 1, 3 and 7 days after the reading. Could the same schedule work in my study?</p>",
+   "color": "green",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "method"
+   ],
+   "created": "2026-09-28T02:45:31.057Z",
+   "modified": "2026-09-28T02:45:31.378Z",
+   "kind": "text",
+   "quote": "In the spaced retrieval condition, they answered the same twelve questions divided across three sessions held one, three and seven days after the reading.",
+   "anchor": {
+    "type": "pdf",
+    "page": 2,
+    "pageLabel": "46",
+    "rects": [
+     {
+      "p": 2,
+      "x": 0.3786178628092866,
+      "y": 0.14588778409090908,
+      "w": 0.4780420926052378,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 2,
+      "x": 0.13099493894601544,
+      "y": 0.163984375,
+      "w": 0.6481602529020726,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 1,
+    "section": "2.2 Materials and procedure"
+   },
+   "screenshot": "screenshots/Sample and Example 2025 41cfd6/p002-65719633ec0466b2.png"
+  },
+  {
+   "id": "e8d041dff135d4f1",
+   "comment": "<p>The main result: 26 points better than rereading, one month later.</p>",
+   "color": "yellow",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "results"
+   ],
+   "created": "2026-09-28T02:45:32.432Z",
+   "modified": "2026-09-28T02:45:32.722Z",
+   "kind": "text",
+   "quote": "Spaced retrieval practice produced the best retention (M = 64%, SD = 11), followed by massed retrieval practice (M = 47%, SD = 13) and rereading (M = 38%, SD = 12).",
+   "anchor": {
+    "type": "pdf",
+    "page": 2,
+    "pageLabel": "46",
+    "rects": [
+     {
+      "p": 2,
+      "x": 0.7709756963970116,
+      "y": 0.4030894886363636,
+      "w": 0.053383559984535665,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 2,
+      "x": 0.13099493894601544,
+      "y": 0.4210866477272727,
+      "w": 0.711082948817079,
+      "h": 0.014545454545454528
+     },
+     {
+      "p": 2,
+      "x": 0.13099493894601544,
+      "y": 0.4391903409090909,
+      "w": 0.4845769337945855,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 4,
+    "section": "3. Results"
+   },
+   "screenshot": "screenshots/Sample and Example 2025 41cfd6/p002-e8d041dff135d4f1.png"
+  },
+  {
+   "id": "4f58fc173707f517",
+   "comment": "<p>Idea: weekly low-stakes quizzes in my tutorial groups, spread over the following week.</p>",
+   "color": "purple",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "teaching"
+   ],
+   "created": "2026-09-28T02:45:34.308Z",
+   "modified": "2026-09-28T02:45:34.603Z",
+   "kind": "text",
+   "quote": "revision schedules should replace some rereading with short, spaced quizzes",
+   "anchor": {
+    "type": "pdf",
+    "page": 3,
+    "pageLabel": "47",
+    "rects": [
+     {
+      "p": 3,
+      "x": 0.6010246374919666,
+      "y": 0.09169034090909091,
+      "w": 0.24788636352225257,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 3,
+      "x": 0.13099493894601544,
+      "y": 0.10978693181818182,
+      "w": 0.31216367902976383,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 1,
+    "section": "4. Discussion"
+   },
+   "screenshot": "screenshots/Sample and Example 2025 41cfd6/p003-4f58fc173707f517.png"
+  },
+  {
+   "id": "1e62ef99ca1ad83a",
+   "comment": "<p>A limitation to mention: one course, and only one month.</p>",
+   "color": "pink",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "limitations"
+   ],
+   "created": "2026-09-28T02:45:36.181Z",
+   "modified": "2026-09-28T02:45:36.480Z",
+   "kind": "text",
+   "quote": "It took place in a single course at one institution, and the final test was given only one month after the last session.",
+   "anchor": {
+    "type": "pdf",
+    "page": 3,
+    "pageLabel": "47",
+    "rects": [
+     {
+      "p": 3,
+      "x": 0.3265662499748956,
+      "y": 0.172890625,
+      "w": 0.5199297828968509,
+      "h": 0.014545454545454545
+     },
+     {
+      "p": 3,
+      "x": 0.13099493894601544,
+      "y": 0.1908877840909091,
+      "w": 0.32027076387773135,
+      "h": 0.014545454545454545
+     }
+    ],
+    "paragraph": 2,
+    "section": "4. Discussion"
+   },
+   "screenshot": "screenshots/Sample and Example 2025 41cfd6/p003-1e62ef99ca1ad83a.png"
+  },
+  {
+   "id": "fdd8b51df1fb0ef0",
+   "comment": "<p>Figure 1, for the slides of my presentation.</p>",
+   "color": "purple",
+   "highlight": true,
+   "listed": true,
+   "tags": [
+    "figure"
+   ],
+   "created": "2026-09-28T02:45:37.554Z",
+   "modified": "2026-09-28T02:45:37.817Z",
+   "kind": "area",
+   "quote": "0% 25% 50% 75%38%Rereading47%Massed retrieval64%Spaced retrieval",
+   "anchor": {
+    "type": "pdf",
+    "page": 2,
+    "pageLabel": "46",
+    "rects": [
+     {
+      "p": 2,
+      "x": 0.2262210796915167,
+      "y": 0.4834375,
+      "w": 0.5462724935732648,
+      "h": 0.21636363636363637
+     }
+    ],
+    "section": "3. Results"
+   },
+   "screenshot": "screenshots/Sample and Example 2025 41cfd6/p002-fdd8b51df1fb0ef0.png"
+  },
+  {
+   "id": "9e86101740233608",
+   "comment": "<p><strong>Summary:</strong> spaced retrieval beat massed retrieval and rereading, and the benefit was largest when students had to apply what they had learnt.</p>",
+   "color": "yellow",
+   "highlight": false,
+   "listed": true,
+   "tags": [
+    "summary"
+   ],
+   "created": "2026-09-28T02:45:38.357Z",
+   "modified": "2026-09-28T02:45:38.364Z",
+   "kind": "note",
+   "anchor": {
+    "type": "pdf",
+    "page": 3,
+    "pageLabel": "47",
+    "rects": []
+   }
+  }
+ ]
+}

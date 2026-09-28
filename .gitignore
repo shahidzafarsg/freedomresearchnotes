@@ -1,0 +1,15 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+release
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.local
+*.log
+
+# Smoke-test output
+scripts/.smoke

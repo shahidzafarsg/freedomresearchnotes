@@ -1,0 +1,89 @@
+appId: uk.freedomsoft.freedomresearchnotes
+productName: FreedomResearchNotes
+copyright: Copyright © 2026 Shahid Zafar (freedomsoft.uk)
+
+directories:
+  output: release
+  buildResources: build
+
+# The packaged app is the Vite build plus the main process, nothing else.
+# Source and node_modules for the interface are build-time only.
+files:
+  - dist/**/*
+  - electron/**/*
+  - build/icon.png
+  - package.json
+  - '!**/*.map'
+
+# The sample project offered from Help, and the licences shown in About.
+extraResources:
+  - from: resources/sample
+    to: sample
+  - from: LICENSE
+    to: LICENSE
+  - from: THIRD_PARTY_NOTICES.md
+    to: THIRD_PARTY_NOTICES.md
+
+# A project is a folder with a .frnotes file in it. Double-clicking that file
+# opens the project. `build/frnotes` is frnotes.ico on Windows and
+# frnotes.icns on a Mac.
+fileAssociations:
+  - ext: frnotes
+    name: FreedomResearchNotes Project
+    description: FreedomResearchNotes Project
+    role: Editor
+    icon: build/frnotes
+
+win:
+  icon: build/icon.png
+  legalTrademarks: FreedomResearchNotes
+  # The installer and the portable exe, for x64. The release workflow also
+  # builds the installer for ARM64 (Windows on Snapdragon), cross-compiled on
+  # its x64 runner: `electron-builder --win nsis --arm64`.
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: FreedomResearchNotes
+  # The same text as LICENSE, with a byte-order mark so the installer shows the © sign (scripts/notices.mjs).
+  license: build/license.txt
+  uninstallDisplayName: FreedomResearchNotes
+  deleteAppDataOnUninstall: false
+  artifactName: ${productName}-Setup-${version}-${arch}.${ext}
+
+portable:
+  artifactName: ${productName}-${version}-portable-${arch}.${ext}
+
+mac:
+  icon: build/icon.png
+  category: public.app-category.education
+  # FreedomResearchNotes-1.0.0-mac-arm64.dmg and .zip, and the same for x64.
+  artifactName: ${productName}-${version}-mac-${arch}.${ext}
+  target:
+    - target: dmg
+      arch: [arm64, x64]
+    - target: zip
+      arch: [arm64, x64]
+  # Not notarised: an ad-hoc signature, which Apple Silicon needs to run the
+  # app at all. The first launch is allowed from System Settings > Privacy &
+  # Security > Open Anyway.
+  identity: '-'
+  hardenedRuntime: false
+  gatekeeperAssess: false
+  extendInfo:
+    NSDocumentsFolderUsageDescription: FreedomResearchNotes keeps your research projects in your Documents folder.
+    NSDesktopFolderUsageDescription: FreedomResearchNotes opens and imports papers from your Desktop.
+    NSDownloadsFolderUsageDescription: FreedomResearchNotes imports the papers you download from journals.
+
+dmg:
+  title: FreedomResearchNotes ${version}
+  artifactName: ${productName}-${version}-mac-${arch}.${ext}

@@ -1,0 +1,128 @@
+name: Build
+
+# Builds the installers for Windows (x64 and ARM64) and macOS (Apple Silicon
+# and Intel), runs the smoke test on the packaged app on each system, and
+# keeps the installers as workflow artifacts. `node scripts/publish.mjs` then
+# publishes them in a release of the public downloads repository,
+# shahidzafarsg/freedomresearchnotes-releases.
+#
+# This repository is private, and GitHub's ARM64 Windows runners are for
+# public repositories only: the ARM64 installer is cross-built on the x64
+# runner, and the smoke test runs on the x64 build.
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+jobs:
+  windows:
+    name: Windows (x64 and ARM64)
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      # npm 11 does not run install scripts by default: Electron's binary is fetched by hand.
+      - name: Install dependencies
+        run: |
+          npm ci
+          node node_modules/electron/install.js
+
+      - name: Build the interface
+        run: npm run build
+
+      - name: Build the x64 installer and portable app
+        run: npx electron-builder --win --x64 --publish never
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+
+      - name: Smoke test on the packaged app
+        env:
+          SMOKE_EXE: release/win-unpacked/FreedomResearchNotes.exe
+        run: node scripts/smoke.mjs
+
+      - name: Build the ARM64 installer
+        run: npx electron-builder --win nsis --arm64 --publish never
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-screenshots
+          path: scripts/.smoke/**
+          if-no-files-found: ignore
+          include-hidden-files: true
+
+      - name: Upload installers
+        uses: actions/upload-artifact@v4
+        with:
+          name: freedomresearchnotes-windows
+          path: release/*.exe
+          if-no-files-found: error
+
+  mac:
+    name: macOS (Apple Silicon and Intel)
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: |
+          npm ci
+          node node_modules/electron/install.js
+
+      # Spotlight and XProtect scan each disk image as it is mounted, which leaves
+      # hdiutil unable to detach it ("resource busy"). Keep both out of the way.
+      - name: Keep Spotlight and XProtect off the disk images
+        run: |
+          sudo mdutil -a -i off || true
+          (while true; do sudo pkill -9 XProtect >/dev/null 2>&1 || true; sleep 2; done) &
+
+      - name: Build the interface
+        run: npm run build
+
+      # One architecture at a time, since both disk images mount under the same
+      # volume name; each is tried twice in case the volume is still busy.
+      - name: Build the apps (.dmg and .zip, arm64 and x64)
+        run: |
+          for arch in arm64 x64; do
+            npx electron-builder --mac --$arch --publish never || npx electron-builder --mac --$arch --publish never
+          done
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+
+      - name: Smoke test on the packaged app
+        env:
+          SMOKE_EXE: release/mac-arm64/FreedomResearchNotes.app/Contents/MacOS/FreedomResearchNotes
+        run: node scripts/smoke.mjs
+
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mac-screenshots
+          path: scripts/.smoke/**
+          if-no-files-found: ignore
+          include-hidden-files: true
+
+      - name: Upload installers
+        uses: actions/upload-artifact@v4
+        with:
+          name: freedomresearchnotes-mac
+          path: |
+            release/*.dmg
+            release/*-mac-*.zip
+          if-no-files-found: error
