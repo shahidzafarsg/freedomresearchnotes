@@ -844,6 +844,9 @@
     box-shadow: var(--shadow);
     color: var(--fg);
     font-size: 13px;
+    /* The title-bar menus and the search results open inside the title bar, which drags the
+       window. Without this they inherit the drag, and Windows takes every click on them. */
+    -webkit-app-region: no-drag;
   }
   .menu-item {
     display: flex;
